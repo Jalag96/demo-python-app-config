@@ -16,12 +16,12 @@ spec:
     spec:
       containers:
         - name: python-app
-          image: quay.io/jalag004/demo-python-app:1.0.6-77bac7e
+          image: quay.io/jalag004/demo-python-app:1.0.7-2d91cfa
           ports:
           - containerPort: 8080
           env:
           - name: APP_VERSION
-            value: "1.0.6-77bac7e"
+            value: "1.0.7-2d91cfa"
           livenessProbe:
             httpGet:
               path: /health
